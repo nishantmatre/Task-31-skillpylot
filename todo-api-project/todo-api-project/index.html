@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Todo API App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <header>
+      <span class="eyebrow">FETCH API • JAVASCRIPT</span>
+      <h1>My Todo List</h1>
+      <p>Keep track of the little things that matter.</p>
+    </header>
+
+    <form id="todo-form" class="todo-form">
+      <label class="sr-only" for="todo-input">New todo</label>
+      <input id="todo-input" type="text" placeholder="What needs to be done?" maxlength="140" required />
+      <button type="submit">＋ Add task</button>
+    </form>
+
+    <div class="toolbar">
+      <span id="count">Loading tasks…</span>
+      <button id="reload" class="text-button" type="button">↻ Refresh</button>
+    </div>
+    <p id="message" role="status" aria-live="polite"></p>
+    <ul id="todo-list" class="todo-list" aria-label="Todo items"></ul>
+    <footer>Demo powered by JSONPlaceholder. Newly added items are sent with POST; this demo API does not permanently save them.</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
